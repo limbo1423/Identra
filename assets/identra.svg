@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+<title>Identra</title>
+<defs><linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="13" y1="8" x2="46" y2="56">
+<stop stop-color="#54adff"/><stop offset="1" stop-color="#9572ff"/>
+</linearGradient></defs>
+
+<g transform="">
+<g transform="translate(4 0) skewX(-7)" fill="none" stroke="url(#signal)" stroke-width="7" stroke-linecap="round">
+<path d="M7 36v-7a25 25 0 0 1 50 0v7"/><path d="M19.5 49V29a12.5 12.5 0 0 1 25 0v21"/>
+<path d="M32 43v14" stroke-width="8"/>
+<circle cx="32" cy="29" r="4.34" fill="#54adff" stroke="none"/>
+</g></g></svg>
