@@ -1,0 +1,38 @@
+# Local attendance records, device lists and exports
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.csv
+*.log
+
+# Local preferences, user presets and game scores
+identra-theme*.json
+identra-theme*.json.*
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Secrets, editor state and local files
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
